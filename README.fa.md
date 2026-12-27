@@ -1,158 +1,57 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX PASS PANEL: an edge server rack with a floating control console" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🛡️ PIMX PASS PANEL
+<!-- PIMX README · PIMX_PASS_PANEL · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX PASS PANEL: یک پنل روی Cloudflare Worker برای کانفیگ‌های VLESS و Trojan."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-Worker در Cloudflare با رابط مدیریت فارسی، ذخیره وضعیت در KV، تولید اشتراک و اتصال پراکسی WebSocket به TCP.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="نقشه‌ی پنل"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="یک پنل کوچیک، با برچسب صادقانه"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🛡️ تجربه | Cloudflare Worker و رابط مدیریت |
-| 🧰 فناوری | `Node.js` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-flow.fa.svg" width="100%" alt="چهار مسیر، یک Worker"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-spotlight.fa.svg" width="100%" alt="یک لینک برای کلاینت"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-walkthrough.fa.svg" width="100%" alt="از ورود تا کلاینت"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-pipeline.fa.svg" width="100%" alt="setup.js چه کار می‌کنه"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-config.fa.svg" width="100%" alt="چیزهایی که تنظیم می‌کنی"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| ⚡ روند کار | ارائه رابط مدیریت توسط خود Worker |
-| 🔌 اتصال | تنظیمات و مسیرهای API مبتنی بر KV |
-| ⚡ روند کار | تولید تنظیمات اشتراک |
-| 🔌 اتصال | پردازش WebSocket با cloudflare:sockets |
+<p align="center"><img src="assets/pimx-readme/08-commands.fa.svg" width="100%" alt="اسکریپت‌ها"/></p>
 
-<a id="پشته-فنی"></a>
+<p align="center"><img src="assets/pimx-readme/09-tree.fa.svg" width="100%" alt="داخل ریپو"/></p>
 
-## 🧰 پشته فنی
+<p align="center"><img src="assets/pimx-readme/10-privacy.fa.svg" width="100%" alt="قبل از انتشار"/></p>
 
-| ابزار | نسخه یا منبع |
-|---|---|
-| Node.js | `package.json` |
+<p align="center"><img src="assets/pimx-readme/11-limits.fa.svg" width="100%" alt="کارهایی که نمی‌کنه"/></p>
 
-<a id="شروع-کار"></a>
+<p align="center"><img src="assets/pimx-readme/12-faq.fa.svg" width="100%" alt="جواب‌های رک"/></p>
 
-## 🚀 شروع کار
+<p align="center"><img src="assets/pimx-readme/13-timeline.fa.svg" width="100%" alt="تاریخچه‌ی کوتاه"/></p>
 
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/14-activity.fa.svg" width="100%" alt="نبض کامیت‌ها"/></p>
 
-<div dir="ltr">
+<p align="center"><img src="assets/pimx-readme/15-related.fa.svg" width="100%" alt="خانواده‌ی PASS"/></p>
 
-```bash
-git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_PANEL.git
-cd PIMX_PASS_PANEL
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_BOT"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX PASS BOT"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PASS_DNS"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX PASS DNS"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_VEIL"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX VEIL"/></a>
+</p>
 
-npm install
-npm run dev
-```
+<p align="center"><img src="assets/pimx-readme/16-credits.fa.svg" width="100%" alt="روی چی اجرا می‌شه"/></p>
 
-</div>
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-<a id="تنظیمات"></a>
-
-## ⚙️ تنظیمات
-
-فایل محیط استاندارد تعریف نشده است. برای تمرین‌های مستقل تنظیم خارجی لازم نیست؛ اگر در کد ثابت‌های سرویس یا مسیر وجود دارد، آن‌ها را پیش از اجرا بررسی کنید.
-
-اتصال‌های میزبانی: `PIMXPASS_KV`.
-
-<a id="استفاده"></a>
-
-## 🎯 استفاده
-
-فضای KV اختصاصی با نام اتصال `PIMXPASS_KV` بسازید، شناسه‌ها را در wrangler.toml عوض و Worker محلی را اجرا کنید. پیش از استقرار تنظیمات و کنترل دسترسی را بررسی کنید.
-
-<a id="ساختار-پروژه"></a>
-
-## 🗂️ ساختار پروژه
-
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`scripts/`](scripts/) | ابزار توسعه و نگهداری |
-| [`src/`](src/) | کد برنامه |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-| [`wrangler.toml`](wrangler.toml) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 سرور توسعه |
-| `npm run start` | ▶️ سرور برنامه |
-
-<div dir="ltr">
-
-```bash
-npm run dev
-npm run start
-```
-
-</div>
-
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-اتصال KV را با شناسه منبع خودتان تنظیم و اسرار را با Wrangler secret ذخیره کنید. Worker را مستقر و در ربات وب‌هوک HTTPS را ثبت کنید. شناسه موجود در تنظیم مخزن را منبع خود فرض نکنید.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-این نسخه نمونه پراکسی و مدیریت است و محدودیت سوکت Cloudflare را دارد. ظاهر پنل به معنی راه‌اندازی سرور WireGuard یا OpenVPN نیست.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-راهنماهای همراه:
-
-- [DEPLOY_GUIDE.md](DEPLOY_GUIDE.md)
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🛡️ **PIMX PASS PANEL** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
